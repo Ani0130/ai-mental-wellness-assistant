@@ -17,8 +17,5 @@ AI-powered mental health chatbot using Sentence Transformers, semantic retrieval
 - Scikit-learn
 - HTML/CSS/JavaScript
 
-## Research Paper
-Included in `/research_paper`
-
 ## Author
 Aniket Jha
