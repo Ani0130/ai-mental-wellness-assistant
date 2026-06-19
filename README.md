@@ -64,17 +64,15 @@ ai-mental-wellness-assistant/
 
 ![Demo](screenshots/chat-demo.png)
 
-## Installation
+---
 
-```bash
-git clone https://github.com/Ani0130/ai-mental-wellness-assistant.git
+## Future Improvements
 
-cd ai-mental-wellness-assistant
-
-pip install -r requirements.txt
-
-python app.py
-```
+- Real-time emotion classification
+- Voice interaction
+- Therapist recommendation system
+- Multi-language support
+- LLM integration
 
 ---
 
