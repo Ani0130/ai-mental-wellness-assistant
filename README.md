@@ -78,16 +78,6 @@ python app.py
 
 ---
 
-## Future Improvements
-
-- Real-time emotion classification
-- Voice interaction
-- Therapist recommendation system
-- Multi-language support
-- LLM integration
-
----
-
 ## Author
 
 Aniket Jha
